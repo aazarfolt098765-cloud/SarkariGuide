@@ -3,14 +3,8 @@
 <p align="center">Find a public service, prepare your documents, and open the right government website.</p>
 <p align="center" dir="rtl" lang="ur">سرکاری خدمات تلاش کریں، ضروری دستاویزات تیار کریں اور متعلقہ سرکاری ویب سائٹ تک پہنچیں۔</p>
 
-<p align="center">
-  <a href="#try-it">Try it</a> ·
-  <a href="#service-directory">Service directory</a> ·
-  <a href="#run-locally">Run locally</a> ·
-  <a href="#contributing">Contributing</a>
-</p>
 
-![Illustration of Faisal Mosque, Minar-e-Pakistan and Badshahi Mosque](dist/sky.webp)
+
 
 **SarkariGuide is an independent project.** It has no government affiliation. Confirm fees, eligibility, and required documents with the issuing department before you apply.
 
