@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#10473e" />
+    <meta
+      name="description"
+      content="SarkariGuide Pakistan — an independent, easy-to-use navigator for public services."
+    />
+    <title>SarkariGuide Pakistan | Citizen Service Navigator</title>
+    <link rel="stylesheet" href="./app.css" />
+  </head>
+  <body>
+    <div id="root">
+      <p role="status" style="padding: 2em">Loading SarkariGuide…</p>
+    </div>
+    <script
+      onerror="
+        document.querySelector('#root').innerText =
+          'Unable to load SarkariGuide. Check your connection and refresh.'
+      "
+      src="./app.js"
+    ></script>
+  </body>
+</html>
